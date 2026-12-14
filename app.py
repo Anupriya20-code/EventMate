@@ -64,7 +64,7 @@ st.markdown(
 
 st.info("Discover events • Register • Get suggestions • Plan events")
 st.image(
-    "event_images/event_collection.png",
+    "event_collection.png",
     caption="Explore Events with EventMate",
     use_container_width=True
 )
